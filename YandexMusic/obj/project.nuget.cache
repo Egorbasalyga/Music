@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "hHG2zQ5hTVY=",
+  "success": true,
+  "projectFilePath": "E:\\Project\\Visual\\YandexMusic\\YandexMusic\\YandexMusic.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia\\11.3.11\\avalonia.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.angle.windows.natives\\2.1.25547.20250602\\avalonia.angle.windows.natives.2.1.25547.20250602.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.buildservices\\11.3.2\\avalonia.buildservices.11.3.2.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.controls.colorpicker\\11.3.11\\avalonia.controls.colorpicker.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.desktop\\11.3.11\\avalonia.desktop.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.diagnostics\\11.3.11\\avalonia.diagnostics.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.fonts.inter\\11.3.11\\avalonia.fonts.inter.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.freedesktop\\11.3.11\\avalonia.freedesktop.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.native\\11.3.11\\avalonia.native.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.remote.protocol\\11.3.11\\avalonia.remote.protocol.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.skia\\11.3.11\\avalonia.skia.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.themes.fluent\\11.3.11\\avalonia.themes.fluent.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.themes.simple\\11.3.11\\avalonia.themes.simple.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.win32\\11.3.11\\avalonia.win32.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\avalonia.x11\\11.3.11\\avalonia.x11.11.3.11.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\harfbuzzsharp\\8.3.1.1\\harfbuzzsharp.8.3.1.1.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\harfbuzzsharp.nativeassets.linux\\8.3.1.1\\harfbuzzsharp.nativeassets.linux.8.3.1.1.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\harfbuzzsharp.nativeassets.macos\\8.3.1.1\\harfbuzzsharp.nativeassets.macos.8.3.1.1.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\harfbuzzsharp.nativeassets.webassembly\\8.3.1.1\\harfbuzzsharp.nativeassets.webassembly.8.3.1.1.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\harfbuzzsharp.nativeassets.win32\\8.3.1.1\\harfbuzzsharp.nativeassets.win32.8.3.1.1.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\km.yandex.music.api\\2.0.6\\km.yandex.music.api.2.0.6.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\km.yandex.music.client\\2.0.6\\km.yandex.music.client.2.0.6.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\microcom.runtime\\0.11.0\\microcom.runtime.0.11.0.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\netcoreaudio\\1.2.0\\netcoreaudio.1.2.0.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\newtonsoft.json\\13.0.3\\newtonsoft.json.13.0.3.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\skiasharp\\2.88.9\\skiasharp.2.88.9.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\skiasharp.nativeassets.linux\\2.88.9\\skiasharp.nativeassets.linux.2.88.9.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\skiasharp.nativeassets.macos\\2.88.9\\skiasharp.nativeassets.macos.2.88.9.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\skiasharp.nativeassets.webassembly\\2.88.9\\skiasharp.nativeassets.webassembly.2.88.9.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\skiasharp.nativeassets.win32\\2.88.9\\skiasharp.nativeassets.win32.2.88.9.nupkg.sha512",
+    "C:\\Users\\marin\\.nuget\\packages\\tmds.dbus.protocol\\0.21.2\\tmds.dbus.protocol.0.21.2.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "YandexMusic depends on NetCoreAudio (>= 1.1.1) but NetCoreAudio 1.1.1 was not found. NetCoreAudio 1.2.0 was resolved instead.",
+      "projectPath": "E:\\Project\\Visual\\YandexMusic\\YandexMusic\\YandexMusic.csproj",
+      "warningLevel": 1,
+      "filePath": "E:\\Project\\Visual\\YandexMusic\\YandexMusic\\YandexMusic.csproj",
+      "libraryId": "NetCoreAudio",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}

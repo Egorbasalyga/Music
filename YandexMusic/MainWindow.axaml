@@ -1,0 +1,19 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="YandexMusic.MainWindow"
+        Title="Yandex Music Player" Width="400" Height="300" WindowStartupLocation="CenterScreen">
+    <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="20">
+        <TextBlock Name="StatusText" 
+                   Text="Связь с Яндексом..." 
+                   FontSize="18" 
+                   TextWrapping="Wrap"
+                   TextAlignment="Center"/>
+        
+        <Button Name="AuthButton" 
+                Content="ОТКРЫТЬ БРАУЗЕР ДЛЯ ВХОДА" 
+                Padding="15,10"
+                HorizontalAlignment="Center"
+                Click="AuthButton_Click"
+                IsVisible="False"/>
+    </StackPanel>
+</Window>
